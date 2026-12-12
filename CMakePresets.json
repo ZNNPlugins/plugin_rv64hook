@@ -1,0 +1,35 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "android",
+      "hidden": true,
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_TOOLCHAIN_FILE": "$env{ANDROID_NDK_HOME}/build/cmake/android.toolchain.cmake",
+        "ANDROID_NDK": "$env{ANDROID_NDK_HOME}",
+        "ANDROID_PLATFORM": "android-21",
+        "ANDROID_STL": "none",
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_POLICY_VERSION_MINIMUM": "3.5"
+      }
+    },
+    {
+      "name": "riscv64",
+      "inherits": "android",
+      "cacheVariables": {
+        "ANDROID_ABI": "riscv64"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "riscv64",
+      "configurePreset": "riscv64",
+      "targets": [
+        "plugins"
+      ]
+    }
+  ]
+}
