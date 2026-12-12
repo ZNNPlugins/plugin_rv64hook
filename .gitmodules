@@ -1,0 +1,3 @@
+[submodule "src/external/rv64hook"]
+	path = src/external/rv64hook
+	url = https://github.com/eirv/riscv64-inline-hook.git

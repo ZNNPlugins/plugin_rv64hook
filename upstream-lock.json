@@ -1,0 +1,7 @@
+[
+  {
+    "path": "src/external/rv64hook",
+    "url": "https://github.com/eirv/riscv64-inline-hook.git",
+    "commit": "de3f6dfc355fb7c96c3307ed015974f485f91d0d"
+  }
+]
