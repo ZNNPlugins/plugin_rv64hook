@@ -1,0 +1,10 @@
+{
+  "changelog": "https://raw.githubusercontent.com/ZNNPlugins/plugin_rv64hook/refs/heads/update/changelog.md",
+  "libUrl": {
+    "riscv64": {
+      "inline": "https://github.com/ZNNPlugins/plugin_rv64hook/releases/download/v0.1.0/libinline_rv64hook-riscv64.so"
+    }
+  },
+  "version": "v0.1.0",
+  "versionCode": 4
+}
